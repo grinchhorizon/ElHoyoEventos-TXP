@@ -1,2 +1,2 @@
 # ElHoyoEventos-TXP
-Texture Pack de en Blanco | By SrTeb© | mc.obicraft.eu
+Texture Pack de El Hoyo Eventos | By SrTeb© | mc.obicraft.eu
